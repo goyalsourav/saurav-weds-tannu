@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useHydrated } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { Volume2, VolumeX } from "lucide-react";
-import weddingPiano from "@/assets/wedding-piano.mp3.asset.json";
+import weddingPiano from "@/assets/wedding-piano.mp3";
 
 export function EnvelopeEntrance({ children }: { children: ReactNode }) {
   const [stage, setStage] = useState<"closed" | "opening" | "revealed">("closed");
@@ -36,7 +36,7 @@ export function EnvelopeEntrance({ children }: { children: ReactNode }) {
 
   return (
     <>
-      <audio ref={audio} src={weddingPiano.url} loop preload="none" data-testid="wedding-music" />
+      <audio ref={audio} src={weddingPiano} loop preload="none" data-testid="wedding-music" />
       {stage === "revealed" && (
         <Button
           type="button"

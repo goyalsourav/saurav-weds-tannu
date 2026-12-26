@@ -1,27 +1,27 @@
-import hero from "@/assets/hero.webp.asset.json";
-import groomWatermark from "@/assets/family-groom-watermark.webp.asset.json";
-import brideWatermark from "@/assets/family-bride-watermark.webp.asset.json";
-import haldat from "@/assets/haldat-ganesha.webp.asset.json";
-import baan from "@/assets/baan.webp.asset.json";
-import bhaat from "@/assets/bhaat.webp.asset.json";
-import sangeet from "@/assets/sangeet.webp.asset.json";
-import baraat from "@/assets/baraat.webp.asset.json";
-import paanigrahan from "@/assets/paanigrahan.webp.asset.json";
-import reception from "@/assets/reception.webp.asset.json";
-import sunlitArch from "@/assets/couple-sunlit-arch.jpeg.asset.json";
-import palaceMoment from "@/assets/couple-palace-moment.jpeg.asset.json";
-import gardenMoment from "@/assets/couple-garden-moment.jpeg.asset.json";
-import eveningDance from "@/assets/couple-evening-dance.jpeg.asset.json";
-import sparklingCelebration from "@/assets/couple-sparkling-celebration.jpeg.asset.json";
+import hero from "@/assets/hero.webp";
+import groomWatermark from "@/assets/family-groom-watermark.webp";
+import brideWatermark from "@/assets/family-bride-watermark.webp";
+import haldat from "@/assets/haldat-ganesha.webp";
+import baan from "@/assets/baan.webp";
+import bhaat from "@/assets/bhaat.webp";
+import sangeet from "@/assets/sangeet.webp";
+import baraat from "@/assets/baraat.webp";
+import paanigrahan from "@/assets/paanigrahan.webp";
+import reception from "@/assets/reception.webp";
+import sunlitArch from "@/assets/couple-sunlit-arch.jpeg";
+import palaceMoment from "@/assets/couple-palace-moment.jpeg";
+import gardenMoment from "@/assets/couple-garden-moment.jpeg";
+import eveningDance from "@/assets/couple-evening-dance.jpeg";
+import sparklingCelebration from "@/assets/couple-sparkling-celebration.jpeg";
 
-export const heroImage = hero.url;
+export const heroImage = hero;
 
 export const COUPLE_PHOTOS = [
-  { image: sunlitArch.url, alt: "Saurav and Tannu by a sunlit yellow archway", width: 853, height: 1280, portrait: true },
-  { image: eveningDance.url, alt: "Saurav and Tannu dancing beneath evening lights", width: 853, height: 1280, portrait: true },
-  { image: sparklingCelebration.url, alt: "Saurav and Tannu holding hands surrounded by sparkling lights", width: 854, height: 1280, portrait: true },
-  { image: palaceMoment.url, alt: "Saurav and Tannu sharing a smile beside a carved palace pillar", width: 1280, height: 853, portrait: false },
-  { image: gardenMoment.url, alt: "Saurav and Tannu holding hands in a sunlit garden", width: 1536, height: 1024, portrait: false },
+  { image: sunlitArch, alt: "Saurav and Tannu by a sunlit yellow archway", width: 853, height: 1280, portrait: true },
+  { image: eveningDance, alt: "Saurav and Tannu dancing beneath evening lights", width: 853, height: 1280, portrait: true },
+  { image: sparklingCelebration, alt: "Saurav and Tannu holding hands surrounded by sparkling lights", width: 854, height: 1280, portrait: true },
+  { image: palaceMoment, alt: "Saurav and Tannu sharing a smile beside a carved palace pillar", width: 1280, height: 853, portrait: false },
+  { image: gardenMoment, alt: "Saurav and Tannu holding hands in a sunlit garden", width: 1536, height: 1024, portrait: false },
 ];
 
 export const RSVP_FORM_URL =
@@ -58,7 +58,7 @@ export const EVENTS: WeddingEvent[] = [
     weekday: "Friday",
     time: "4:00 PM",
     venue: RESIDENCE,
-    image: haldat.url,
+    image: haldat,
     alt: "Lord Ganesha surrounded by flowers for Haldat",
   },
   {
@@ -70,7 +70,7 @@ export const EVENTS: WeddingEvent[] = [
     weekday: "Saturday",
     time: "10:00 AM",
     venue: RESIDENCE,
-    image: baan.url,
+    image: baan,
     alt: "Illustration of the Baan ceremony",
   },
   {
@@ -82,7 +82,7 @@ export const EVENTS: WeddingEvent[] = [
     weekday: "Monday",
     time: "11:00 AM",
     venue: BHAVAN,
-    image: bhaat.url,
+    image: bhaat,
     alt: "Illustration of the Bhaat ceremony",
   },
   {
@@ -94,7 +94,7 @@ export const EVENTS: WeddingEvent[] = [
     weekday: "Monday",
     time: "8:00 PM",
     venue: BHAVAN,
-    image: sangeet.url,
+    image: sangeet,
     alt: "Illustration of the couple dancing at the sangeet",
   },
   {
@@ -106,7 +106,7 @@ export const EVENTS: WeddingEvent[] = [
     weekday: "Tuesday",
     time: "1:00 PM",
     venue: BHAVAN,
-    image: baraat.url,
+    image: baraat,
     alt: "Illustration of the groom arriving on a horse",
   },
   {
@@ -118,7 +118,7 @@ export const EVENTS: WeddingEvent[] = [
     weekday: "Tuesday",
     time: "4:00 PM",
     venue: BHAVAN,
-    image: paanigrahan.url,
+    image: paanigrahan,
     alt: "Faceless illustration of the bride and groom taking pheras around the sacred fire",
   },
   {
@@ -130,7 +130,7 @@ export const EVENTS: WeddingEvent[] = [
     weekday: "Tuesday",
     time: "7:00 PM",
     venue: BHAVAN,
-    image: reception.url,
+    image: reception,
     alt: "Illustration of the couple at the reception",
   },
 ];
@@ -189,7 +189,7 @@ export const FAMILY_WELCOME = {
 export const FAMILIES = [
   {
     name: "Saurav",
-    watermark: groomWatermark.url,
+    watermark: groomWatermark,
     relation: "Son of",
     parents: ["Smt. Manju Devi", "Lt. Shri Gopal Prasad Ji Agrawal"],
     grandRelation: "Grandson of",
@@ -197,7 +197,7 @@ export const FAMILIES = [
   },
   {
     name: "Tannu",
-    watermark: brideWatermark.url,
+    watermark: brideWatermark,
     relation: "Daughter of",
     parents: ["Smt. Saroj Devi", "Sahji Shri Sunil Agrawal"],
     grandRelation: "Granddaughter of",
